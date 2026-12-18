@@ -806,4 +806,3 @@ func _make_audio(kind: String, duration: float) -> AudioStreamWAV:
 		audio.loop_begin = 0
 		audio.loop_end = count
 	return audio
-
